@@ -1,4 +1,4 @@
-name: project-name
+name: hello-data
 channels:
   - conda-forge
 dependencies:
